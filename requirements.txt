@@ -1,0 +1,10 @@
+# Core runtime dependencies
+openai>=1.30.0
+python-dotenv>=1.0.1
+httpx>=0.27.0
+
+# Local Voice STT / TTS (optional for text-only mock/testing)
+faster-whisper>=1.0.3
+edge-tts>=6.1.12
+soundfile>=0.12.1
+numpy>=1.26.0

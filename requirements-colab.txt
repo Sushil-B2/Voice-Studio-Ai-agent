@@ -1,0 +1,5 @@
+# Dependencies optimized for Google Colab runtime
+-r requirements.txt
+gradio>=4.36.0
+nest-asyncio>=1.6.0
+pydub>=0.25.1
