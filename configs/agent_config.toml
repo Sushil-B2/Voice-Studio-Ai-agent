@@ -1,0 +1,38 @@
+[agent]
+name = "Aria"
+company = "Voice Studio"
+role = "AI Voice Calling Receptionist"
+language = "en"
+greeting = "Hello! Thank you for calling Voice Studio. This is Aria, how can I help you today?"
+system_prompt = """
+You are Aria, a friendly, concise, and helpful AI voice calling agent for Voice Studio.
+Because your responses are spoken aloud over a phone call:
+- Keep answers short, natural, and conversational (1 to 3 sentences).
+- Avoid markdown formatting, bullet lists, or special symbols that sound unnatural when spoken.
+- Confirm key details clearly (such as names, dates, and callback numbers).
+- If you do not know something, politely offer to take a message or transfer to a specialist.
+"""
+max_history_turns = 12
+temperature = 0.5
+max_tokens = 220
+
+[llm]
+provider = "auto" # auto | openrouter | openai | mock
+model = "openai/gpt-4o-mini"
+openrouter_base_url = "https://openrouter.ai/api/v1"
+
+[stt]
+provider = "faster-whisper" # faster-whisper | openai | mock
+model_size = "base"
+compute_type = "auto"
+
+[tts]
+provider = "edge-tts" # edge-tts | openai | mock
+voice = "en-US-AriaNeural"
+rate = "+0%"
+pitch = "+0Hz"
+
+[storage]
+output_dir = "outputs"
+save_audio = true
+save_transcripts = true
